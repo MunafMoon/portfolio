@@ -1,0 +1,7 @@
+.footer {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 0 0 2.5rem;
+  color: var(--text-soft);
+  text-align: center;
+}

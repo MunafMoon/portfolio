@@ -1,0 +1,9 @@
+.appShell {
+  min-height: 100vh;
+}
+
+.main {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 6rem 0 3rem;
+}
