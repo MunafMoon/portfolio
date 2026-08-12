@@ -46,30 +46,30 @@ export const projectCategories = ["All", "Frontend", "Full Stack", "UI Engineeri
 
 export const projects = [
   {
-    title: "Commerce Control Center",
+    title: "Silicon Recruit Stafing Agency",
     category: "Full Stack",
     description:
-      "A unified operations dashboard that helped teams manage inventory, orders, and customer activity from one place. It reduced workflow friction by surfacing critical metrics, task queues, and backend actions in a single interface.",
+      "A unified recruitment operations dashboard designed to streamline candidate tracking, client orders, and team workflows from a single interface. By surfacing key pipeline metrics, urgent placement queues, and administrative actions in one central hub, it reduced operational friction and enabled recruiter teams to fill roles faster.",
     tags: ["React", "Node.js", "REST API", "Dashboard UX"],
-    liveUrl: "https://example.com/live-demo",
-    sourceUrl: "https://example.com/source-code"
+    liveUrl: "https://www.siliconrecruit.com/",
+    // sourceUrl: "https://example.com/source-code"
   },
   {
-    title: "Performance-First Marketing Site",
+    title: "MIT Vadodara",
     category: "Frontend",
     description:
-      "A conversion-focused frontend built for fast rendering, animated storytelling, and strong mobile usability. The system emphasized clean component design and measurable performance improvements across key landing pages.",
+      "Engineered a high-converting landing page web app for a mobile repairing institute, designed to convert student inquiries into course enrollments. Built with a fast-rendering frontend and interactive animated storytelling, the platform showcases course modules, lab infrastructure, and student success stories while delivering a seamless, mobile-first experience.",
     tags: ["React", "CSS Modules", "Performance", "Animations"],
-    liveUrl: "https://example.com/live-demo",
-    sourceUrl: "https://example.com/source-code"
+    liveUrl: "https://www.mitinst.com/",
+    sourceUrl: "https://github.com/MunafMoon/MobileInTech"
   },
   {
-    title: "Design System Workbench",
-    category: "UI Engineering",
+    title: "Fitness coaching system",
+    category: "Frontend",
     description:
       "A reusable component workbench created to standardize interface behavior, states, and accessibility patterns. It enabled faster product delivery by giving teams a shared UI language with documented building blocks.",
     tags: ["React", "Design System", "Accessibility", "Component Library"],
-    liveUrl: "https://example.com/live-demo",
-    sourceUrl: "https://example.com/source-code"
+    liveUrl: "https://munafmoon.github.io/fitnesssystem/",
+    sourceUrl: "https://github.com/MunafMoon/fitnesssystem"
   }
 ];
