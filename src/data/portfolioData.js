@@ -46,6 +46,33 @@ export const projectCategories = ["All", "Frontend", "Full Stack", "UI Engineeri
 
 export const projects = [
   {
+    title: "FresherJobs AI — AI-Powered Job & Internship Aggregator",
+    category: "Full Stack",
+    description:
+      "A centralized job portal designed specifically to help freshers and students discover entry-level roles and internships in one place.",
+    tags: ["AI", "Python", "React", "Node.js", "REST API"],
+    liveUrl: "https://fresherjobs-ai.onrender.com/",
+    // sourceUrl: "https://example.com/source-code"
+  },
+  {
+    title: "Production E-Commerce Platform",
+    category: "Full Stack",
+    description:
+      "A full-featured, production-grade online storefront built for real-world commercial use.",
+    tags: ["React", "Python", "REST API", "AI"],
+    liveUrl: "dukaan-ai-steel.vercel.app",
+    // sourceUrl: "https://example.com/source-code"
+  },
+  {
+    title: "Go Digital 24x7 — Marketing Studio Website",
+    category: "Frontend",
+    description:
+      "A modern, conversion-focused web presence crafted for a digital marketing agency.",
+    tags: ["React", "AI"],
+    liveUrl: "go-digital-24x7.vercel.app",
+    // sourceUrl: "https://example.com/source-code"
+  },
+  {
     title: "Silicon Recruit Stafing Agency",
     category: "Full Stack",
     description:
